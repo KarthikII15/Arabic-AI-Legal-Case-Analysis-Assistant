@@ -1,0 +1,207 @@
+{
+  "summary": {
+    "total_tests": 11,
+    "passed_tests": 11,
+    "failed_tests": 0,
+    "success_rate": 100.0
+  },
+  "failed_tests": [],
+  "all_results": [
+    {
+      "test": "Root Endpoint",
+      "success": true,
+      "details": "Message: Arabic AI Legal Chatbot API",
+      "response_data": {
+        "message": "Arabic AI Legal Chatbot API",
+        "version": "2.0.0"
+      },
+      "timestamp": "2026-02-11T13:18:40.175031"
+    },
+    {
+      "test": "Health Endpoint",
+      "success": true,
+      "details": "AI Loaded: True, Version: 2.0.0",
+      "response_data": {
+        "status": "ok",
+        "ai_loaded": true,
+        "version": "2.0.0"
+      },
+      "timestamp": "2026-02-11T13:18:40.213408"
+    },
+    {
+      "test": "Create Conversation",
+      "success": true,
+      "details": "Created conversation ID: 73afaa73-138e-43e9-beb0-b6940a18ecba",
+      "response_data": {
+        "id": "73afaa73-138e-43e9-beb0-b6940a18ecba",
+        "title": "New Chat",
+        "created_at": "2026-02-11T13:18:40.245066Z",
+        "updated_at": "2026-02-11T13:18:40.245069Z"
+      },
+      "timestamp": "2026-02-11T13:18:40.249771"
+    },
+    {
+      "test": "Get Conversations",
+      "success": true,
+      "details": "Retrieved 2 conversations",
+      "response_data": [
+        {
+          "id": "73afaa73-138e-43e9-beb0-b6940a18ecba",
+          "title": "New Chat",
+          "created_at": "2026-02-11T13:18:40.245066Z",
+          "updated_at": "2026-02-11T13:18:40.245069Z"
+        },
+        {
+          "id": "fe8e0767-8bea-4a5a-888c-1bf83d0e4af0",
+          "title": "New Chat",
+          "created_at": "2026-02-11T13:17:08.800413Z",
+          "updated_at": "2026-02-11T13:17:08.800417Z"
+        }
+      ],
+      "timestamp": "2026-02-11T13:18:40.291471"
+    },
+    {
+      "test": "Send Message",
+      "success": true,
+      "details": "Message sent successfully, ID: 72810043-509d-4409-9dbc-f7efb2e0b32a",
+      "response_data": {
+        "id": "72810043-509d-4409-9dbc-f7efb2e0b32a",
+        "conversation_id": "73afaa73-138e-43e9-beb0-b6940a18ecba",
+        "role": "user",
+        "content": "مرحبا، أريد تحليل قضية قانونية",
+        "content_type": "text",
+        "metadata": null,
+        "timestamp": "2026-02-11T13:18:40.327806Z"
+      },
+      "timestamp": "2026-02-11T13:18:40.356410"
+    },
+    {
+      "test": "AI Chat Response",
+      "success": true,
+      "details": "AI response generated, length: 233 chars",
+      "response_data": {
+        "id": "c714a070-b0d1-4036-a2af-fca922fd98d6",
+        "conversation_id": "73afaa73-138e-43e9-beb0-b6940a18ecba",
+        "role": "assistant",
+        "content": "شكراً لرسالتك! 📩\n\nللحصول على تحليل قانوني، يرجى:\n1. إرسال نص القضية أو الحكم القانوني\n2. أو رفع ملف PDF/DOCX\n\nيمكنك أيضاً استخدام الأزرار السريعة أدناه للبدء.\n\nTo get legal analysis, please send a case text or upload a PDF/DOCX file.",
+        "content_type": "text",
+        "metadata": null,
+        "timestamp": "2026-02-11T13:18:40.390849Z"
+      },
+      "timestamp": "2026-02-11T13:18:40.395632"
+    },
+    {
+      "test": "Get Messages",
+      "success": true,
+      "details": "Retrieved 2 messages",
+      "response_data": [
+        {
+          "id": "72810043-509d-4409-9dbc-f7efb2e0b32a",
+          "conversation_id": "73afaa73-138e-43e9-beb0-b6940a18ecba",
+          "role": "user",
+          "content": "مرحبا، أريد تحليل قضية قانونية",
+          "content_type": "text",
+          "metadata": null,
+          "timestamp": "2026-02-11T13:18:40.327806Z"
+        },
+        {
+          "id": "c714a070-b0d1-4036-a2af-fca922fd98d6",
+          "conversation_id": "73afaa73-138e-43e9-beb0-b6940a18ecba",
+          "role": "assistant",
+          "content": "شكراً لرسالتك! 📩\n\nللحصول على تحليل قانوني، يرجى:\n1. إرسال نص القضية أو الحكم القانوني\n2. أو رفع ملف PDF/DOCX\n\nيمكنك أيضاً استخدام الأزرار السريعة أدناه للبدء.\n\nTo get legal analysis, please send a case text or upload a PDF/DOCX file.",
+          "content_type": "text",
+          "metadata": null,
+          "timestamp": "2026-02-11T13:18:40.390849Z"
+        }
+      ],
+      "timestamp": "2026-02-11T13:18:40.472527"
+    },
+    {
+      "test": "Quick Replies",
+      "success": true,
+      "details": "Retrieved 4 quick replies",
+      "response_data": [
+        {
+          "id": "analyze",
+          "text_ar": "تحليل قضية",
+          "text_en": "Analyze Case",
+          "action": "analyze"
+        },
+        {
+          "id": "summarize",
+          "text_ar": "تلخيص نص",
+          "text_en": "Summarize Text",
+          "action": "summarize"
+        },
+        {
+          "id": "classify",
+          "text_ar": "تصنيف القضية",
+          "text_en": "Classify Case",
+          "action": "classify"
+        },
+        {
+          "id": "help",
+          "text_ar": "مساعدة",
+          "text_en": "Help",
+          "action": "help"
+        }
+      ],
+      "timestamp": "2026-02-11T13:18:40.513708"
+    },
+    {
+      "test": "File Upload (TXT)",
+      "success": true,
+      "details": "File uploaded successfully, extracted 160 characters",
+      "response_data": {
+        "filename": "test_case.txt",
+        "text": "\n        هذه قضية قانونية تجريبية.\n        المدعي: أحمد محمد\n        المدعى عليه: شركة الخدمات\n        موضوع الدعوى: مطالبة بتعويض مالي قدره 50000 ريال\n        ",
+        "length": 160
+      },
+      "timestamp": "2026-02-11T13:18:40.553053"
+    },
+    {
+      "test": "Text Analysis",
+      "success": true,
+      "details": "Analysis completed - Type: قضية عمالية, Confidence: 0.70",
+      "response_data": {
+        "classification": {
+          "case_type": "labor",
+          "name_ar": "قضية عمالية",
+          "name_en": "Labor Case",
+          "confidence": 0.7,
+          "matched_keywords": [
+            "فصل",
+            "تعويض"
+          ]
+        },
+        "summary": {
+          "facts": "قضية عمالية - المدعي: سالم أحمد ضد المدعى عليه: شركة البناء المحدودة موضوع الدعوى: مطالبة بمستحقات عمالية وتعويض عن فصل تعسفي المبلغ المطالب به: 75000 ريال سعودي تاريخ الفصل: 15/03/2024",
+          "reasoning": null,
+          "verdict": null
+        },
+        "entities": {
+          "compensation_amount": "000",
+          "date": "15/03/2024",
+          "plaintiff": "سالم أحمد ضد المدعى عليه: شركة البناء المحدودة\n   ",
+          "defendant": "شركة البناء المحدودة\n            موضوع الدعوى: مطا"
+        },
+        "recommendation": {
+          "recommendation_ar": "بناءً على تحليل القضية، يُنصح بالتركيز على إثبات العلاقة التعاقدية وتوثيق المستحقات المالية. تأكد من تقديم عقد العمل وكشوف الرواتب كأدلة داعمة.",
+          "recommendation_en": "Based on the case analysis, it is recommended to focus on proving the contractual relationship and documenting financial entitlements.",
+          "direction": "neutral",
+          "confidence": 0.7
+        }
+      },
+      "timestamp": "2026-02-11T13:18:40.589522"
+    },
+    {
+      "test": "Delete Conversation",
+      "success": true,
+      "details": "Conversation 73afaa73-138e-43e9-beb0-b6940a18ecba deleted successfully",
+      "response_data": {
+        "status": "deleted"
+      },
+      "timestamp": "2026-02-11T13:18:40.626433"
+    }
+  ]
+}
